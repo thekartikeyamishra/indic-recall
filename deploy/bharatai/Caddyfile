@@ -1,0 +1,4 @@
+search.thebharatai.me {
+	encode gzip
+	reverse_proxy search:8080
+}

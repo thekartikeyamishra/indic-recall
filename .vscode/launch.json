@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Serve",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "indicrecall.cli",
+      "args": ["serve"],
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

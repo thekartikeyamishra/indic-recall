@@ -1,0 +1,22 @@
+# On a server:  docker compose -f deploy/bharatai/compose.yaml up -d --build
+services:
+  search:
+    build:
+      context: ../..
+      dockerfile: deploy/bharatai/Dockerfile
+    restart: unless-stopped
+    mem_limit: 1g
+    environment:
+      INDICRECALL_PROXIES: "1" # Caddy
+      INDICRECALL_HOSTS: search.thebharatai.me
+      INDICRECALL_ORIGINS: https://www.thebharatai.me,https://thebharatai.me
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports: ["80:80", "443:443"]
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+    depends_on: [search]
+volumes:
+  caddy_data:

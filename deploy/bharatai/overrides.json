@@ -1,0 +1,48 @@
+{
+  "exclude": {
+    "stand-up": "Ended on 31 March 2025; a replacement is being drafted (business-standard.com, 16 March 2026)",
+    "up-laptop": "Eligibility and amount could not be confirmed on an official page"
+  },
+  "summaries": {
+    "pm-kisan": {
+      "en": "Income support for farming families, paid straight to the bank account in three instalments a year.",
+      "hi": "किसान परिवारों के लिए आर्थिक सहायता, जो साल में तीन किश्तों में सीधे बैंक खाते में आती है।"
+    },
+    "pm-mudra": {
+      "en": "Collateral-free loans to start or grow a small non-farm business. The categories are Shishu, Kishor, Tarun and Tarun Plus.",
+      "hi": "छोटा गैर-कृषि व्यवसाय शुरू करने या बढ़ाने के लिए बिना गारंटी का ऋण। श्रेणियां हैं शिशु, किशोर, तरुण और तरुण प्लस।"
+    },
+    "ayushman": {
+      "en": "Health cover for hospital treatment at listed government and private hospitals, without paying at the hospital.",
+      "hi": "सूचीबद्ध सरकारी और निजी अस्पतालों में भर्ती होकर इलाज के लिए स्वास्थ्य बीमा, बिना नकद भुगतान के।"
+    },
+    "pm-awas": {
+      "en": "Help for rural families without a proper house to build a permanent (pucca) home.",
+      "hi": "गांव के बेघर या कच्चे मकान में रहने वाले परिवारों को पक्का घर बनाने के लिए सहायता।"
+    },
+    "pm-ujjwala": {
+      "en": "Cooking gas (LPG) connections for women from poor households.",
+      "hi": "गरीब परिवारों की महिलाओं के लिए रसोई गैस (एलपीजी) कनेक्शन।"
+    },
+    "nsp": {
+      "en": "One portal for school and college students to find and apply for many government scholarships.",
+      "hi": "स्कूल और कॉलेज के विद्यार्थियों के लिए एक पोर्टल, जहां कई सरकारी छात्रवृत्तियों के लिए आवेदन किया जा सकता है।"
+    },
+    "pm-vishwakarma": {
+      "en": "Training, a toolkit and low-interest loans for traditional artisans such as carpenters, blacksmiths, potters and tailors.",
+      "hi": "बढ़ई, लोहार, कुम्हार और दर्जी जैसे पारंपरिक कारीगरों के लिए प्रशिक्षण, औजार और कम ब्याज पर ऋण।"
+    },
+    "e-shram": {
+      "en": "Registration card for workers in the unorganised sector, such as construction, domestic and daily wage workers.",
+      "hi": "निर्माण, घरेलू काम और दिहाड़ी जैसे असंगठित क्षेत्र के मजदूरों के लिए पंजीकरण कार्ड।"
+    },
+    "sukanya": {
+      "en": "A long-term savings account that parents open for a daughter under ten years old.",
+      "hi": "दस साल से कम उम्र की बेटी के नाम माता-पिता द्वारा खोला जाने वाला लंबी अवधि का बचत खाता।"
+    },
+    "atal-pension": {
+      "en": "A monthly pension after the age of 60, built up from regular contributions while working.",
+      "hi": "काम करते समय नियमित योगदान के बदले 60 साल की उम्र के बाद हर महीने पेंशन।"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Find a government scheme",
+  "placeholder": "Ask in your own words, any script",
+  "examples": ["beti ke liye bachat khata", "dukan kholne ke liye loan", "வீடு கட்ட உதவி", "ఆసుపత్రి చికిత్స కార్డు"],
+  "notice": "A search demo by TheBharatAI covering 10 central government schemes. Independent: not affiliated with the Government of India or BharatGen. Descriptions are simplified, so check the official site before you apply. Searches are not saved."
+}
